@@ -1,0 +1,504 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 16px;
+    height: 13px;
+}
+body{
+    color: white;
+}
+h1{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 30px;
+    text-align: center;
+    color: white;
+
+}
+
+/*h2{
+    width: 100px;
+    height: 50%;
+    color: black;
+    z-index: 9999;
+    text-align: center;
+    background-color: red;
+}*/
+.cardLista{
+
+	height: 650px;
+}
+.mainContainer{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(36, 36, 36);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card{
+    width: 80%;
+    height: auto;
+    background-color: rgba(255 255 255/0.10);
+    border-radius: 32px;
+    padding: 32px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /*faz os dois terem a mesma altura*/
+    position: relative;
+    font-family: Arial, sans-serif;
+    flex-wrap: nowrap; 
+    flex-direction: row;
+    z-index: 1;
+    overflow: hidden;
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background: rgba(255, 255, 255, 0.01);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #888;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb{
+    background: #555;
+}
+label{
+    font-weight: bold;
+    margin-left: 10px;
+}
+.esquerda, .direita{
+width: 50%;
+max-width: 100%;
+height: 100%;
+padding: 10px 0;
+display:flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+position: relative;
+z-index: 1;
+}
+
+table{
+	border-collapse: collapse;
+	border-spacing: 5px;
+	overflow:hidden;
+
+}
+
+/*  */
+.lista{
+    padding: 20px;
+	border-radius: 10px;
+	overflow: hidden; 
+	position: relative;
+	width:100%;
+	padding:10px;
+	border-radius: 12px;
+	max-height:10000px;
+	overflow-y:auto;
+	overflow-x:auto;
+	z-index:10;
+	max-height:600px;
+	max-width:690px;
+    background-color: rgba(255, 255, 255, 0.247);
+    color:black;
+    margin-top: 70px;
+}
+
+
+.tabelaContatos {
+  border-collapse: collapse;
+  width: 90%;
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+
+.tabelaContatos th {
+  background-color: rgba(255, 255, 255, 0.4);
+  color: black;
+  font-weight: bold;
+  padding-top: 15px;
+  padding-left: 13px;
+
+}
+
+
+.tabelaContatos td {
+  background-color: rgba(255, 255, 255, 0.5);
+  padding: 13px;
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  
+}
+
+.tabelaContatos td:first-child {
+  text-align: center;
+  font-weight: bold;
+  position: relative;
+  z-index: 1;
+  color: #333;
+}
+
+
+.tabelaContatos td:first-child::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+/*ALTERNA CORES*/
+.tabelaContatos tbody tr:nth-child(4n+1) td:first-child::before {
+  background-color: rgb(192, 97, 203);
+}
+
+.tabelaContatos tbody tr:nth-child(4n+2) td:first-child::before {
+  background-color: #f48fb1;
+}
+
+.tabelaContatos tbody tr:nth-child(4n+3) td:first-child::before {
+  background-color: rgb(220, 138, 221);
+}
+
+.tabelaContatos tbody tr:nth-child(4n+4) td:first-child::before {
+  background-color: #81d4fa;
+}
+
+/*TEXTO */
+.tabelaContatos tbody tr:nth-child(4n+1) td:first-child {
+  color: rgb(97, 53, 131);
+}
+.tabelaContatos tbody tr:nth-child(4n+2) td:first-child {
+  color: #880e4f;
+}
+.tabelaContatos tbody tr:nth-child(4n+3) td:first-child {
+  color: rgb(145, 65, 172);
+}
+.tabelaContatos tbody tr:nth-child(4n+4) td:first-child {
+  color: #01579b;
+}
+
+/*  */
+th,td{
+	padding:11px;
+	text-align:left;
+	background-color: rgba(255, 255, 255, 0.671);
+	
+}
+
+.listaContato,.criarContato{
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    button{
+    	width: 87px;
+        font-weight: bold;
+        border: none;
+        outline: none;
+        background: linear-gradient(90deg, #968FF8 10%, #f9d3ef 100%); 
+    }
+    button:hover{
+    color: black;
+    background: #968FF8;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.124);
+    }
+}
+.btnSalvar, .btnNovo{
+	width:200px;
+}
+.btnExcluir{
+        width: 40px;
+
+    }
+
+input{
+    width: 400px;
+    height: 40px;
+    max-width: 400px;
+    padding: 8px 10px;
+    border-radius: 12px;
+    background-color: rgba(255 255 255 / .10);
+    color:white;
+    font-size: 18px;
+    border: none;
+    outline: none;
+}
+
+.criarContato,.listaContato{ 
+         width: 400px; 
+ }   
+
+button{
+    color: rgba (0 0 0/.5);
+    padding: 8px 10px;
+    border-radius: 12px;
+    margin-top: 5px;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    outline: none;
+    cursor: pointer;  
+}
+   
+button:hover{
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.criarContato button, .listaContato button{
+	display:flex;
+	position: fixed;
+    width: 300px;
+    height: 120px;
+    font-size: 23px;
+    border-radius: 40px;
+    box-shadow: 0 0 2px rgba(122, 52, 145, 0.3); 
+    background: rgba(255, 255, 255, 0.44);
+    font-family: sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    color:rgb(142, 82, 142);
+    
+}
+
+.criarContato button{
+	position:fixed;
+	margin-bottom:46px;
+	
+/*     margin-left: 120px; */
+/*     margin-bottom: 100px; */
+/*     margin-top: 50px; */
+
+}
+
+.listaContato button{
+	position: fixed;
+	margin-top: 30px;
+/*     margin-right: 120px; */
+/*     margin-bottom: 100px; */
+/*     margin-top: 500px; */
+
+
+}
+
+.criarContato button:hover, 
+.listaContato button:hover{
+    transform: scale(1.1);
+}
+
+.direita input{
+    margin-top: 25px;
+}
+
+.criarContato, .listaContato{
+    position: absolute;
+}
+
+.pesquisa button{
+    width: 50%;
+    width: 10x;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 25%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: left;
+    z-index: 1000; 
+    color:rgba(255, 255, 255, 0.806);
+    background: rgba(255, 255, 255, 0.288);
+    cursor:pointer;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.pesquisa .paragrafo{
+    position: fixed;
+    top:45px;
+    left: 25%;
+    z-index: 9999;
+    border: 0.5px solid black;
+    padding: 10px 10px 10px;
+    text-align: left;
+    width: 50%;
+    height: 300px;
+    border-radius: 10px;
+    background-color: rgb(52, 52, 52);
+    font-size: 18px;
+    font-family: Georgia;
+
+    p{
+        margin: 5px 0 20px 0;
+    }
+    p:hover{
+        width: 99%;
+        height: 40px;
+        border-radius: 10px;
+        padding: 10px;
+        background-color: rgb(64, 64, 64);
+        cursor: default;
+    }
+}
+
+/*BOTÃO INTEGRANTES*/
+
+.paragrafo.noActive{
+    opacity: 0;
+}
+
+.paragrafo.active{
+   opacity: 1;
+}
+/*TRANSICAO FUNDO*/
+
+.card::after {
+    content: "";
+    position: absolute;
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.357) ;
+    width: 100%;/*105%;*/
+    height: 200%;
+    background: linear-gradient(to top, rgb(90, 8, 168) 10%, rgb(255, 255, 255)80%);
+    border-radius: 50%;
+    right: 0;
+    top: -50%;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}
+/*.card::after{
+    content: "";
+    width: 105%;
+    height: 200%;
+    background: red;
+    /*background-image: url("");
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+}*/
+
+/*LISTA ACTIVE*/
+.card.listaActive .listaContato{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.listaActive .formCriarContato{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.listaActive .formCriarContato{
+    transform: translateX(0);
+    transition: all 3s 3s 3s;
+}
+
+.card.listaActive::after{
+    transform: translateX(50%) ;
+}
+
+/*CADASTRO ACTIVE*/
+
+.card.cadastroActive .criarContato{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.cadastroActive .formListaContato{
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card.listaActive .formListaContato{
+    transform: translateX(0);
+    transition: all 3s 3s 3s;
+}
+
+.card.cadastroActive::after{
+    transform: translateX(-50%);
+}
+
+/*TRANSIÇÃO FORMS*/
+.card::after{
+    transition: all .5s;
+}
+
+.listaContato{
+    transition: all .3s 0;
+
+}
+
+.formCriarContato,
+.formListaContato {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.25s ease, transform 0.3s ease;
+}
+
+.card.cadastroActive .formCriarContato,
+.card.listaActive .formListaContato {
+    opacity: 1;
+    transform: translateX(0);
+    transition-delay: 0.5s; 
+}
+
+.formCriarContato button,
+.formListaContato button {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.card.cadastroActive .formCriarContato button,
+.card.listaActive .formListaContato button {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.5s;
+}
+
+.criarContato button,
+.listaContato button {
+    transform: translateY(20px);
+    transition: opacity 10s ease, transform 0.5s ease;
+}
+
+/* DELAY */
+.card.cadastroActive .criarContato button,
+.card.listaActive .listaContato button {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 10s;
+}
+
